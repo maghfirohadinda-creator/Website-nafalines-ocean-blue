@@ -1,0 +1,160 @@
+/* HERO TEXT */
+.welcome-text,
+.brand-text {
+  font-weight: 700;
+  color: white;
+  letter-spacing: 2px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.7);
+}
+
+/* BANNER */
+.banner {
+  background: url(https://images.openai.com/static-rsc-4/9YGnLYqNqjUqvNAQW26RJ8C-PSrKulwpvxdQkKTNhUty2Xi7TfZeCeokah2vv2o7Uy6HAhmLyt8qhp7P6aD6-7rnyuHvEWncOQYnYUNzxDjd9-xEe4zFsqmD1z9EtJHRp1W34i-FnTaMLdAymNE21NxXfrBEX_5tbHiJgFtGrrlbf9C3HB3yIXhUggX8SD6n?purpose=fullsize) no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* ICON */
+.icon-animate {
+  transition: 0.3s ease;
+}
+
+.icon-animate:hover {
+  transform: scale(1.15);
+  color: #38bdf8;
+}
+
+/* ANIMASI */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* CARD */
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ALUR  */
+.alur-card {
+  padding: 20px; 
+  border-radius: 12px; 
+  border: 1.5px solid rgba(56, 189, 248, 0.5); 
+  background: white;
+  transition: 0.3s;
+}
+
+.alur-card:hover {
+  transform: translateY(-6px); 
+  border-color: #38bdf8;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+}
+/* PANAH DI SAMPING BOX */
+.arrow-kanan {
+  position: absolute;
+  right: -25px; 
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: #94a3b8;
+}
+.tracking-box {
+  display: flex;
+  max-width: 500px;
+  gap: 10px;
+}
+
+.tracking-input {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.tracking-btn {
+  border-radius: 10px;
+}
+
+.tracking-result {
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  padding: 25px;
+  max-width: 700px;
+}
+
+.step {
+  text-align: center;
+  opacity: 0.3;
+}
+
+.step.active {
+  opacity: 1;
+  color: #38bdf8;
+}
+
+.line {
+  flex: 1;
+  height: 3px;
+  background: rgba(255,255,255,0.2);
+}
+
+.line.active {
+  background: #38bdf8;
+}
+/* BUTTON */
+.btn-custom {
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+}
+
+/* KONTAK */
+#Kontak p {
+  font-size: 14px;
+  color: #334155;
+}
+
+#Kontak h6 {
+  font-weight: bold;
+}
+html {
+  scroll-behavior: smooth;
+}
+.fade-up.delay-1 {
+  transition-delay: 0.2s;
+}
+
+.fade-up.delay-2 {
+  transition-delay: 0.4s;
+}
+
+.fade-up.delay-3 {
+  transition-delay: 0.6s;
+}
+.fade-up.delay-4 {
+  transition-delay: 0.8s;
+}
+.fade-up {
+  transform: translateY(60px);
+}
